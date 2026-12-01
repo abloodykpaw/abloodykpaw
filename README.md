@@ -8,12 +8,12 @@ Based in Caracas, Venezuela · Open to remote roles in Spanish · Building techn
 
 `TypeScript` · `React` · `Next.js` · `Supabase` · `Neon` · `Shopify` · `PostgreSQL` · `Python` · `Node.js` · `Vercel` · `AWS`
 
-## Live demos
+## Live demos (click → enter the site)
 
-- **[Prestige Nutrition](https://apex-fuel-propuestas.vercel.app/en)** — multi-market supplements storefront (EN / ES-VE), checkout demo
-- **[TuSalud CRM Demo](https://abloodykpaw.github.io/tusalud-crm-demo/)** — insurance ops CRM (fictional data). Login `admin` / `Demo2026!`
-- **[Portfolio](https://abloodykpaw.github.io/portafolio/)** — case studies and CV
-- **[oxxus-demo](https://github.com/abloodykpaw/oxxus-demo)** — credit repair portal (code; needs its own Supabase to run)
+- **[Prestige Nutrition](https://apex-fuel-propuestas.vercel.app/en)** — multi-market storefront (EN / ES-VE). No login.
+- **[TuSalud CRM Demo](https://abloodykpaw.github.io/tusalud-crm-demo/)** — insurance ops CRM. Login `admin` / `Demo2026!`
+- **[OXXUS Demo](https://oxxus-demo.vercel.app)** — credit repair portal. Prefills `admin@demo.oxxus.local` / `Demo2026!Oxxus` → click Entrar
+- **[Portfolio](https://abloodykpaw.github.io/portafolio/)** — case studies + CV + demo access notes
 
 ## Highlight repos
 
